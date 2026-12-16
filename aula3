@@ -1,0 +1,7 @@
+const idade = 18;
+const temCadastro = true;
+const podeAcessar = idade >= 18 &&
+      temCadastro;
+
+      console.log(podeAcesssar); // true
+      
